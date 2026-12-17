@@ -86,3 +86,6 @@ impl mod_api::Hooks for Mod {
         crate::config::client().backup_world_type.set(backup_type);
     }
 }
+
+#[cfg(test)]
+mod cherished_worlds_tests;

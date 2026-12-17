@@ -2,7 +2,7 @@
 //! touch the crate's global state (the favorites set, the client config, the
 //! Create World toggle), mirroring the JVM's single-instance statics.
 
-use horizon_mod_cherished_worlds::*;
+use crate::*;
 use std::sync::{Mutex, OnceLock};
 
 fn state_lock() -> std::sync::MutexGuard<'static, ()> {
